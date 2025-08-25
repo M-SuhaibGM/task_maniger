@@ -1,0 +1,61 @@
+/* components/Footer.css */
+.footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    padding: 1rem;
+    border-top: 1px solid #e5e7eb;
+    background-color: #f1f5f9;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media (min-width: 768px) {
+    .footer-container {
+        max-width: 1536px;
+    }
+}
+
+.footer-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.footer-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+    background: transparent;
+    border: none;
+    color: #374151;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.footer-btn:hover {
+    color: #1f2937;
+}
+
+/* Mobile styles */
+@media (max-width: 767px) {
+    .footer-buttons {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+    }
+}
+
+/* Desktop styles */
+@media (min-width: 768px) {
+    .footer-buttons {
+        display: flex;
+        width: auto;
+    }
+}

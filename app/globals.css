@@ -40,3 +40,133 @@ a {
     color-scheme: dark;
   }
 }
+
+
+
+
+/* layout css */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+body {
+  line-height: 1.5;
+  color: #333;
+}
+
+/* Layout styles */
+.layout-container {
+  height: 100vh;
+  background-color: #f1f5f9;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  padding-top: 5rem;
+  padding-bottom: 2.5rem;
+  background-color: #f1f5f9;
+  flex: 1;
+}
+
+
+
+/* styles/HomePage.css */
+.home-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  min-height: 70vh;
+  padding: 2rem;
+}
+
+.home-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.badge {
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  padding: 1rem;
+  background-color: #fef3c7;
+  color: #92400e;
+  border-radius: 9999px;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.medal-icon {
+  height: 1.5rem;
+  width: 1.5rem;
+  margin-right: 0.5rem;
+}
+
+.heading {
+  font-size: 1.875rem;
+  color: #262626;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+  .heading {
+    font-size: 3.75rem;
+  }
+}
+
+.gradient-text {
+  font-size: 1.875rem;
+  background-image: linear-gradient(to right, #c026d3, #db2777);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  padding-bottom: 1rem;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .gradient-text {
+    font-size: 3.75rem;
+  }
+}
+
+.description {
+  font-size: 0.875rem;
+  color: #a3a3a3;
+  margin-top: 1rem;
+  max-width: 20rem;
+  text-align: center;
+  line-height: 1.5;
+}
+
+@media (min-width: 768px) {
+  .description {
+    font-size: 1.25rem;
+    max-width: 42rem;
+  }
+}
+
+.cta-button {
+  margin-top: 1.5rem;
+  background-color: rgb(101, 101, 240);
+  padding: 10px ;
+  border-radius: 10px;
+}
